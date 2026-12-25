@@ -1,0 +1,18 @@
+name: CI for nodejs application
+on: [push]
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone code
+        run: echo "cloning the codebase"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test code
+        run: echo "running test on codebase"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build code
+        run: echo "building the code"
